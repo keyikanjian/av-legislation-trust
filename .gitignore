@@ -1,0 +1,23 @@
+# Data files (raw data not tracked)
+data/av_legislation_data.xlsx
+
+# Generated output documents (reproducible from scripts)
+../自动驾驶数据分析（论文）/
+
+# Report generation script (internal use only)
+generate_report.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp Word lock files
+~$*

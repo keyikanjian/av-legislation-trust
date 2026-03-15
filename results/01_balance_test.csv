@@ -1,0 +1,9 @@
+﻿Variable,Test,Statistic,p,Result
+Age,ANOVA,1.824,0.141,ns
+Driving Experience,ANOVA,1.108,0.345,ns
+Traffic Attention,ANOVA,0.116,0.951,ns
+Digital Literacy,ANOVA,0.048,0.986,ns
+Regulatory Trust,ANOVA,2.594,0.051,ns
+Gender,Chi-square,4.998,0.172,ns
+Education,Chi-square,18.269,0.108,ns
+Residence,Chi-square,2.205,0.531,ns

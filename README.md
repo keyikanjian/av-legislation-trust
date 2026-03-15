@@ -22,14 +22,12 @@ Run in the following order:
 | `03_ancova.py` | ANCOVA main effects with Tukey HSD post-hoc |
 | `03b_simple_mediation.py` | Simple mediation (X → risk perception → trust) via Bootstrap |
 | `04_moderated_mediation.py` | Moderated mediation via Bootstrap (5,000 iterations) |
-| `generate_report.py` | Generate `Analysis_Report.docx` (main report) and `Appendix.docx` |
+
 
 ## Output
 
 - `results/` — CSV files for all analyses
 - `figures/` — PNG plots
-- `../自动驾驶数据分析（论文）/Analysis_Report.docx` — Main statistical report
-- `../自动驾驶数据分析（论文）/Appendix.docx` — Appendix (reliability item details, b-path tables)
 
 ## Dependencies
 
